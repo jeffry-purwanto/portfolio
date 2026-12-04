@@ -1,0 +1,8 @@
+[application]
+name = "jeffry-portfolio"
+
+[web.app]
+title = "Jeffry Purwanto · SAP ABAP Developer"
+# Project site (username.github.io/portfolio): set this to the repo name.
+# User site (repo named username.github.io): delete this line.
+base_path = "portfolio"
