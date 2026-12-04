@@ -189,7 +189,9 @@ fn IdCard() -> Element {
                             div { class: "tg",
                                 em { style: "background:var(--yel)", "ABAP" }
                                 em { style: "background:var(--mint)", "Fiori" }
-                                em { style: "background:var(--lil)", "OData" }
+                                em { style: "background:var(--lil)", "BW" }
+                                em { style: "background:var(--cor)", "SAC" }
+                                em { style: "background:var(--sky)", "Superset" }
                             }
                         }
                         span { class: "gl" }
@@ -208,7 +210,7 @@ fn IdCard() -> Element {
                             " zhello.\n\n"
                             span { class: "k", "DATA" }
                             "(name)  = "
-                            span { class: "s", "'Jeffry'" }
+                            span { class: "s", "'Jeffry Purwanto'" }
                             ".\n"
                             span { class: "k", "DATA" }
                             "(years) = "
